@@ -1,17 +1,47 @@
-# uas_mp
+Nama: Dika Sutia Putra
+NIM: 231011400412
+Kelas: 06TPLE008
 
-A new Flutter project.
+Jawaban untuk No 1
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+### 1. Sketsa Layout
 
-A few resources to get you started if this is your first Flutter project:
+Struktur tampilan aplikasi:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Scaffold
+- AppBar
+- Body (Container + Padding)
+- ListView
+- WorkshopCard (data dynamic)
+- Container
+- Column
+- Row (Judul + Kuota)
+- Row (Tanggal)
+- Row (Lokasi)
+- ElevatedButton (Daftar)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 2. Alasan Pemilihan Widget
+
+* Scaffold digunakan sebagai struktur utama halaman
+* ListView digunakan agar data workshop bisa di-scroll
+* Container digunakan untuk membuat tampilan card dengan custom design
+* Column digunakan untuk menyusun elemen secara vertikal
+* Row digunakan untuk menyusun elemen secara horizontal
+* SizedBox digunakan untuk memberi jarak antar elemen
+* ElevatedButton digunakan sebagai tombol aksi daftar
+
+
+### 3. Kesalahan UI yang Dihindari
+
+1. Tampilan terlalu padat sehingga sulit dibaca
+2. Tidak ada hierarki visual yang membedakan informasi penting
+
+### 4. Penjelasan UX
+
+* Menggunakan spacing agar tampilan tidak terlalu penuh
+* Judul dibuat lebih besar dan tebal agar mudah dilihat
+* Informasi dikelompokkan dalam satu card
+* Menggunakan icon untuk membantu pemahaman visual
+* Tombol dibuat full width agar mudah diklik
+* Warna background dibuat lebih soft agar nyaman di mata
